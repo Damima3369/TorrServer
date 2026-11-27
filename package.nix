@@ -12,7 +12,7 @@
 
 let
   pname = "torrserver" + (if withGst then "-gst" else "");
-  version = "MatriX.151";
+  version = "MatriX.152";
 
   system = stdenv.hostPlatform.system;
 
@@ -20,21 +20,21 @@ let
     x86_64-linux = {
       standard = {
         url = "https://github.com/YouROK/TorrServer/releases/download/${version}/TorrServer-linux-amd64";
-        hash = "1rl7j48cmbb6mhjarlk3rf1kywilj5lanbfacx7gv491mcz40xyi"; # UPDATE_HASH_X86_STD
+        hash = "1fspwi8f5mk23gffqhc77klvy0ga5jwz61zzw2mlp2nfg6821f0b"; # UPDATE_HASH_X86_STD
       };
       gst = {
         url = "https://github.com/YouROK/TorrServer/releases/download/${version}/TorrServer-gst-linux-amd64";
-        hash = "0a236b23mv3rxgmmjdmjim01g6r01b0ami530hn2874ma5lcwfz3"; # UPDATE_HASH_X86_GST
+        hash = "0ahj6idivgcmd6cnf1gz98j7g27fkk0s5gxblcb01fqilhzvcm3n"; # UPDATE_HASH_X86_GST
       };
     };
     aarch64-linux = {
       standard = {
         url = "https://github.com/YouROK/TorrServer/releases/download/${version}/TorrServer-linux-arm64";
-        hash = "1j2v8rknpxlbwhq26lvs9bbd19zgcm8i55y6ml76m4d32rrj3p85"; # UPDATE_HASH_ARM_STD
+        hash = "1ndpqi39ma6z4niaijpih59y6hvh53q3q8zy3snzgv7klghf8kac"; # UPDATE_HASH_ARM_STD
       };
       gst = {
         url = "https://github.com/YouROK/TorrServer/releases/download/${version}/TorrServer-gst-linux-arm64";
-        hash = "1h5l1ikvm6rvivkknl6gnhxiz9aq6fvq1k96afbmlil1hb3a5z7j"; # UPDATE_HASH_ARM_GST
+        hash = "1wla3j6pjn6ciwhv1hzk0ndi7fl4nsyvhvjkg8q01miih35jffh4"; # UPDATE_HASH_ARM_GST
       };
     };
   };
